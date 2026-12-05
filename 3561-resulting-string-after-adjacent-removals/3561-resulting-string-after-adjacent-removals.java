@@ -4,6 +4,9 @@ class Solution {
         return diff == 1 || diff == 25;
     }
 
+
+
+    // Stack behaviour in string.
     public String resultingString(String s) {
         StringBuilder sb = new StringBuilder(s.length());
         for (int i = 0; i < s.length(); i++) {
